@@ -1,6 +1,6 @@
 Welcome to the capstone wiki!
 
-
+![](https://docs.google.com/drawings/d/1v9n1fFpmHhzqHC-DHk_DNrnB3sUWCTKg279f6SR0wns/edit)
 
 **SEC335 VMs**
 _This will be expanded on in the near future by emailing Devin Paden and getting a better understanding of what he is looking for._
