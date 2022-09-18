@@ -8,4 +8,4 @@ might look into this for ideas
 could be interesting if AWS cloud was used 
 4. AHMED, A. Privilege Escalation Techniques [electronic resource] / Ahmed, Alexis. [s. l.]: Packt Publishing, 2021. Disponível em: https://discovery-ebsco-com.cobalt.champlain.edu/linkprocessor/plink?id=1f74aa05-79e9-38fd-ad5c-15b63571946c. Acesso em: 18 set. 2022.
 more about privilege escalation
-5.
+5. I will reference a lot of previous labs and pen testing experience from the past classes and use a lot of that as well.
