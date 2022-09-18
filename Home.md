@@ -1,6 +1,7 @@
 Welcome to the capstone wiki!
 
-![](https://docs.google.com/drawings/d/1v9n1fFpmHhzqHC-DHk_DNrnB3sUWCTKg279f6SR0wns/edit)
+![image](https://user-images.githubusercontent.com/58434225/190923062-7e5b7384-e1c3-4cb5-84ea-64c01ab47746.png)
+
 
 **SEC335 VMs**
 _This will be expanded on in the near future by emailing Devin Paden and getting a better understanding of what he is looking for._
