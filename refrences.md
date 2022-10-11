@@ -6,4 +6,6 @@ This is a blog on how to work with the AWS security hub and AWS open search for 
 3. https://www.youtube.com/watch?v=oBac-GAoZJ8
 This explains the uses of the AWS security hub.
 4. https://www.youtube.com/watch?v=bHaQ7X45jdA
-helps create a test environment to test my SIEM tools on
+Helps create a test environment to test my SIEM tools on
+5. https://docs.aws.amazon.com/organizations/latest/userguide/orgs_getting-started_concepts.html
+Helps with the test environment I think I will need to set up an organization for a test environment.
