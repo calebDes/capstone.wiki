@@ -1,0 +1,3 @@
+(As of right now) 
+**Outcome**
+At this moment I don't have a demonstration because of my AWS account permissions. When trying to set up the test environment I realized my school AWS account didn't have access to all the services I needed. At the moment I am waiting for feedback from Adam if I will need to create my own amazon account and pay out of pocket for these services or if there is a way he can give me access to the services through the school account. As soon as I figure it out I will complete my demonstration.  
