@@ -1,0 +1,1 @@
+My goal is to create an AWS siem in a small test environment. In this environment, I will mess around with security rules and create alerts to better understand how it works. 
