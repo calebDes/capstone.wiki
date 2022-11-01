@@ -6,7 +6,9 @@ I researched the services I would need to complete my demonstration for an AWS s
 
 **create test environment**
 I had a lot of issues with creating my test environment with the school account, but after asking Adam if I could do it with my own account and transfer the billing to the school everything when a lot smoother.
-1. I used this link in cloud formation to create a [template](https://aes-siem-us-east-1.s3.amazonaws.com/siem-on-amazon-opensearch-service.template) to deploy a SIEM
+1. I used this link in cloud formation to create a [template](https://aes-siem-us-east-1.s3.amazonaws.com/siem-on-amazon-opensearch-service.template) to deploy a SIEM. Here is an image of what it looks like:
+![template1-designer](https://user-images.githubusercontent.com/58434225/199140827-3dd39baa-16d8-462f-8c50-5178ee2d3d5e.png)
+
  
 **Using AWS security hub**
 
