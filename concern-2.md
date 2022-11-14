@@ -9,6 +9,6 @@ https://aws.amazon.com/marketplace/solutions/security/siem
 This resource shows all the AWS premade siem solutions helpful to get an understanding of the solutions provided by AWS.
 
 https://aws.amazon.com/cloudwatch/
-This is the AWS solution know as cloud watch it is AWS's personal siem. 
+This is the AWS solution known as cloud watch it is AWS's personal siem. 
 
 Both of these don't influence my concern too much, but they are potential future solutions to look into as mentioned in my mitigation.
