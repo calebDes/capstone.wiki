@@ -1,0 +1,5 @@
+**Problem Statement**
+In modern times on the cloud, many individuals or organizations want a way to actively monitor their resources to understand what is going on. They also want to prevent potential problems in real time rather than figuring out they got attacked afterward and attempting to mitigate the ongoing damages. There are pre-made services provided by AWS cloud but they are often times expensive or unaffordable for a smaller network.
+
+**Solution**
+The goal of this capstone would be to build a siem that can actively monitor and prevent problems in real-time at a price point that is adjusted by the number of recourses needed to monitor the system. Most premade siems on AWS have a set price that isn't affordable for a smaller network this siem can be adjusted based on the size of the network which makes it more module/affordable. 
