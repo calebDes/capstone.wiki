@@ -11,8 +11,8 @@ I had a lot of issues with creating my test environment with the school account,
 ![image](https://user-images.githubusercontent.com/58434225/200460711-92f2b8d0-1ae6-4661-b446-f739bacbc862.png)
 I had a lot of problems configuring the template to work over time which required a lot of trouble shooting. The final issue I had was with the es loader lamda function. I worked around this by setting the limit to concurrency limit to 0 and throttled the function to get the siem up and running.  
  
-**Using AWS security hub**
-
-**Using AWS OpenSearch**
+**Using AWS security hub/guard duty**
+![image](https://user-images.githubusercontent.com/58434225/206951944-d23325e5-457b-4fef-9dec-44223216b706.png)
+I was able to view the siem activity on open search dashboard I created
 
 
