@@ -10,3 +10,9 @@
 * I will meet with adam in person on Tuesday and deploy the siem through his root account 
 * After it is deployed I will consult with the team and adam and discuss what they want to be monitored and gain permissions from them to monitor those resources 
  
+**week3**
+
+* I was able to deploy the siem and gain access to the dashboard finally
+* I have gained an iam account to the cyber.local network
+* I am now trying to advance to some monitoring, but I have to wait for permissions from tanner to access my iam account with guard duty
+* they haven't given me any specific things to monitor yet but I will just work on some basic siem alerting/monitoring
