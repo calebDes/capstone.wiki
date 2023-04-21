@@ -29,3 +29,7 @@ root sign in alarm
 authentication alarm
 
 ![image](https://user-images.githubusercontent.com/58434225/233473751-4dea0bb4-9590-4041-bd3a-12fb921ba04f.png)
+
+**created alert destination**
+
+![image](https://user-images.githubusercontent.com/58434225/233733352-ec19f18f-0f63-4022-bc5b-34a9ce2f94ce.png)
