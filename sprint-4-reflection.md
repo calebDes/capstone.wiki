@@ -15,3 +15,4 @@
 * created an admin escalation monitor
 * created a reporting feature in the siem
 * Had an issue with the notification services for my alerts so asked Adam to update my siem dashboard because some online research said that could be the reason and I know the dashboard hasn't been updated since its deployment.
+* prepared for the presentation a bit more aswell
